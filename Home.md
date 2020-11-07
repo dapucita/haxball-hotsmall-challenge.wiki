@@ -22,4 +22,4 @@ This structures are not implemented yet :D
 [HaxBall Headless Host API](https://github.com/haxball/haxball-issues/wiki/Headless-Host)
 
 # Copyrights
-MIT License.
+![MIT Licence](https://img.shields.io/github/license/dapucita/haxball-hotsmall-challenge?style=flat-square)
