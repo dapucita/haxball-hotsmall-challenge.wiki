@@ -45,3 +45,35 @@ export const tweaks_geoLocationOverride = {
 ```
 
 If you want set to other location, edit `code` `lat` `lon`.
+
+## Prohibit Double Joinning into the room
+
+If you want to allow double joining, disable this option.
+
+Open `tweaks.ts` and find this part:
+
+```
+export const tweaks_doubleJoinBlock: boolean = true;
+```
+
+and change like this:
+
+```
+export const tweaks_doubleJoinBlock: boolean = false;
+```
+
+### Open Chromium engine as Headless mode
+
+If you don't want to open the bot as headless mode, disable this option.
+
+Open `tweaks.ts` and find this part:
+
+```
+export const tweaks_headlessMode: boolean = true;
+```
+
+and change like this:
+
+```
+export const tweaks_headlessMode: boolean = false;
+```
