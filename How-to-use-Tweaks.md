@@ -62,7 +62,7 @@ and change like this:
 export const tweaks_doubleJoinBlock: boolean = false;
 ```
 
-### Open Chromium engine as Headless mode
+## Open Chromium engine as Headless mode
 
 If you don't want to open the bot as headless mode, disable this option.
 
