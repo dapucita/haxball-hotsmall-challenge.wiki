@@ -58,8 +58,6 @@ Launch the bot application. Command it.
 
 > npm start
 
-You could see the GUI-based window.
-
 DO NOT CLOSE the Command Line window.
 
 # Step 7 : Run
